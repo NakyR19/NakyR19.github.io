@@ -59,6 +59,18 @@ A seleção de Pages e o preenchimento do Play Console exigem acesso às respect
 
 Referências: [fonte de publicação do GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) e [HTTPS](https://docs.github.com/en/pages/getting-started-with-github-pages/securing-your-github-pages-site-with-https).
 
+### Se o envio pelo terminal estiver bloqueado
+
+Uma conexão que permite ler o repositório pode não ter permissão de escrita. O erro `Resource not accessible by integration` exige revisar as permissões da integração no GitHub. Não compartilhe tokens pelo chat.
+
+Você também pode publicar os arquivos pela interface do GitHub:
+
+1. Extraia o pacote ZIP do site, se estiver usando o pacote fornecido na entrega. Não envie o ZIP como um único arquivo: o GitHub Pages precisa dos arquivos extraídos.
+2. Abra [o repositório](https://github.com/NakyR19/NakyR19.github.io). Se estiver vazio, clique em **uploading an existing file**; se já houver arquivos, use **Add file → Upload files**.
+3. Envie `index.html`, `README.md`, `.gitignore`, `.nojekyll` e as pastas `assets` e `apps`, preservando a estrutura. Mostre arquivos ocultos no gerenciador de arquivos para selecionar os nomes que começam com ponto. O `index.html` deve ficar diretamente na raiz, sem uma pasta extra envolvendo o site. Não envie `.git/` ou `.codegraph/`.
+4. Confirme o envio com **Commit changes** na branch `main`.
+5. Siga os passos 2 a 8 da seção de publicação: configurar Pages, acompanhar Actions, conferir HTTPS e cadastrar as URLs no Play Console.
+
 ## Atualizar o conteúdo
 
 Edite o HTML da página correspondente; o estilo compartilhado está em `assets/style.css`. Atualize a data de revisão quando houver mudança no conteúdo. Após conferir, crie um commit e envie para `main`: com Pages configurado, novas publicações são automáticas.
