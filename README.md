@@ -1,6 +1,6 @@
 # NakyR Solutions — site público
 
-Site estático de suporte e privacidade, em português do Brasil, hospedado no GitHub Pages. HTML e CSS, sem dependências, JavaScript, backend, analytics ou formulários.
+Site estático de suporte e privacidade, com política em português e inglês, hospedado no GitHub Pages. HTML e CSS, sem dependências, JavaScript, backend, analytics ou formulários.
 
 Responsável: **NakyR Solutions**. Contato público: **nakyr.solutions@gmail.com**.
 
@@ -100,3 +100,7 @@ Siga as [instruções oficiais do AdMob](https://support.google.com/admob/answer
 ## Próximos aplicativos
 
 Quando os recursos e as práticas de dados estiverem definidos, acrescente páginas próprias de suporte e privacidade em `apps/comparador-precos/` e `apps/planejador-ceia/`. Só então inclua links na página inicial. Não publique políticas genéricas ou páginas incompletas antecipadamente.
+
+## Atualização 1.3.0 — 02/12/2026
+
+Política completa em português e inglês, com links entre idiomas. A URL em inglês é https://nakyr19.github.io/apps/calendario-escalas/privacy/. As páginas distinguem a versão 1.2.2 dos novos recursos da 1.3.0 enquanto a atualização está em teste. Backup por arquivo, lembretes, widgets e registro local de tentativas de avaliação estão documentados. Compras seguem desativadas e anúncios são de teste.

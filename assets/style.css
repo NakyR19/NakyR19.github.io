@@ -81,3 +81,8 @@ section[id] { scroll-margin-top: 1.5rem; }
   .document { max-width: none; padding: 0; }
   .notice { border: 1px solid; background: white; }
 }
+
+/* Language links stay readable and easy to reach on small screens. */
+.language-nav { margin-block: 1rem; }
+.language-nav .button { min-height: 3rem; }
+.document { overflow-wrap: anywhere; }
